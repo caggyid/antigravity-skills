@@ -1,0 +1,16 @@
+{
+  "name": "antigravity-skills",
+  "displayName": "Antigravity Skills Pack",
+  "version": "1.0.0",
+  "description": "Paket skill Antigravity: Ponytail, Anti-Slop, Taste, Web Design Guidelines, Humanizer, Grill Me, Superpowers, Webapp Testing, Trail of Bits, Caveman.",
+  "category": "Developer Tools",
+  "keywords": [
+    "skills",
+    "antigravity",
+    "code-quality",
+    "design",
+    "testing",
+    "security",
+    "workflow"
+  ]
+}
